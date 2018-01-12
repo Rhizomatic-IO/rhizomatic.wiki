@@ -6,7 +6,7 @@ Rhizomatic is a runtime built on the Java Platform Module System [(JPMS)](http:/
 
 ### Systems and Layouts
 
-### Image Production
+### Image Assembly
 
 ### Development
 
